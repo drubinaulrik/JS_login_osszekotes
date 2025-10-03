@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bejelentkezés / Regisztráció</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="kod.js" defer></script>
+  </head>
+  <body>
+    <h1 id="udv">Üdvözöllek!</h1>
+
+    <div id="belepes-doboz">
+      <h2>Bejelentkezés</h2>
+      <input type="email" id="belepes-email" placeholder="Email" /><br />
+      <input type="password" id="belepes-jelszo" placeholder="Jelszó" /><br />
+      <button id="belepes-gomb">Bejelentkezés</button>
+      <p>
+        Nincs még fiókod te kis újonc?
+        <a href="#" id="mutat-regisztracio">Hát akkor itt most tudsz regisztrálni!</a>
+      </p>
+      <div id="belepes-uzenet"></div>
+    </div>
+
+    <div id="regisztracio-doboz" style="display: none">
+      <h2>Regisztráció</h2>
+      <input type="email" id="regisztracio-email" placeholder="Email" /><br />
+      <input
+        type="password"
+        id="regisztracio-jelszo"
+        placeholder="Jelszó"
+      /><br />
+      <input
+        type="password"
+        id="regisztracio-jelszo2"
+        placeholder="Jelszó megerősítése"
+      /><br />
+      <button id="regisztracio-gomb">Regisztráció</button>
+      <p>
+        Van már fiókod?
+        <a href="#" id="mutat-belepes">Itt tudsz bejelentkezni!</a>
+      </p>
+      <div id="regisztracio-uzenet"></div>
+    </div>
+
+    <div id="siker-modal" class="modal">
+      <div class="modal-content">
+        <span id="zar-modal">&times;</span>
+        <h1>A bejelentkezés sikeres volt!</h1>
+        <p>
+          Jó hogy újra közöttünk vagy, nagyon örülünk és ez most TÖKÉLETES!
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
